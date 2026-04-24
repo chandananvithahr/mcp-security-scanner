@@ -1,8 +1,0 @@
-{
-  "/api/report/[scanId]/route": "app/api/report/[scanId]/route.js",
-  "/api/scan/route": "app/api/scan/route.js",
-  "/_not-found/page": "app/_not-found/page.js",
-  "/page": "app/page.js",
-  "/results/[scanId]/page": "app/results/[scanId]/page.js",
-  "/pricing/page": "app/pricing/page.js"
-}
